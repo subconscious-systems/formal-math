@@ -1,0 +1,29 @@
+# LaTeX sources and build artifacts (not published)
+paper/
+*.tex
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.synctex.gz
+*.toc
+*.xdv
+build.sh
+
+# Lean / Lake build outputs and downloaded dependencies
+.lake/
+*.olean
+*.ilean
+
+# Secrets and local environment
+.env
+.env.*
+*.pem
+*.key
+
+# OS / editor
+.DS_Store
+*.swp

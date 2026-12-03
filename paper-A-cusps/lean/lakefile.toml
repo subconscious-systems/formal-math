@@ -1,0 +1,15 @@
+name = "paperA"
+defaultTargets = ["PaperA"]
+
+# Mathlib pinned to the v4.36.0 release (same commit as ../../../sat-counting).
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.36.0"
+
+[[lean_lib]]
+name = "PaperA"
+
+[lean_lib.leanOptions]
+autoImplicit = false
+relaxedAutoImplicit = false
