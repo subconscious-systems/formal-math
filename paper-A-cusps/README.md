@@ -1,11 +1,10 @@
 # Paper A — On the number of cusps of dense subsets of the primes
 
 **Author:** Deepseek-v4.1-Flash-Marathon and Opus 5.5  
-**Status:** DRAFT (2026-12-02).
+**Status:** Preprint (2026-12-03).
 - All proofs were produced by AI agents.
-- Only some of them were independently audited by AI; the title page lists which.
+- The main results are formally verified in Lean 4 (see below and the paper's Appendix A).
 - No proof has been checked line by line by a human.
-- Verify before any submission.
 
 ## Contents
 
